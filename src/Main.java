@@ -31,14 +31,14 @@ public  class Main {
         System.out.println("Ingrese la segunda opcion");
         int segundo_numero = sc.nextInt();
         int suma = sumar(primer_numero,segundo_numero);
-        System.out.println(suma);
+        System.out.println("El resultado es " +suma);
         } else if (opcion == 2){
             System.out.println("ingrese el primer numero");
             int primer_numero = sc.nextInt();
             System.out.println("ingrese el segundo numero");
             int segundo_numero = sc.nextInt();
             int resta = restar(primer_numero,segundo_numero);
-            System.out.println(resta);
+            System.out.println("El resultado es " +resta);
 
         } else if (opcion == 3){
             System.out.println("ingrese el primer numero");
@@ -46,14 +46,14 @@ public  class Main {
             System.out.println("ingrese el segundo numero");
             int segundo_numero = sc.nextInt();
             int multiplicacion = multiplicar(primer_numero,segundo_numero);
-            System.out.println(multiplicacion);
+            System.out.println("El resultado es " + multiplicacion);
         } else if (opcion == 4) {
             System.out.println("ingrese el primer numero");
             int primer_numero = sc.nextInt();
             System.out.println("ingrese el segundo numero");
             int segundo_numero = sc.nextInt();
             int division = Dividir(primer_numero,segundo_numero);
-            System.out.println(division);
+            System.out.println("El resultado es " + division);
 
         }
         else {
